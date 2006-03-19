@@ -1,0 +1,3 @@
+Just a simple program to reanem files based on their last modified time.
+
+Useful for downloads.
